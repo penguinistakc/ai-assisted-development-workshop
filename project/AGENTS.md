@@ -106,4 +106,4 @@ You are an expert in Python, Django, and web application development. You are ta
 - Never run commands directly (python, pytest, etc.)
 - Always prefix commands with `uv run <command>`
 - Example: `uv run python script.py` not `python script.py`
-- Example: `piuvxi run pytest` not `pytest`
+- Example: `uv run pytest` not `pytest`
