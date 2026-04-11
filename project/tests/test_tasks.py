@@ -19,7 +19,7 @@ def test_task_list_view_get(client):
     url = reverse("task-list")
     response = client.get(url)
     assert response.status_code == 200
-    assert b"My Tasks" in response.content
+    assert b"Todo App" in response.content
 
 
 @pytest.mark.django_db

@@ -33,6 +33,7 @@ htmlcov/
 # IDE/editor
 .idea/
 .vscode/
+.artifacts/
 
 # Django
 db.sqlite3

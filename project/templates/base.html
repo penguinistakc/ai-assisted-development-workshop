@@ -11,7 +11,7 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ['Inter', 'system-ui', 'sans-serif'],
+              sans: ['Manrope', 'system-ui', 'sans-serif'],
             },
           },
         },
@@ -19,13 +19,25 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="bg-stone-50 text-stone-900 min-h-screen font-sans antialiased">
-    <div class="max-w-2xl mx-auto px-4 py-12">
-      {% block content %}{% endblock %}
+  <body class="min-h-screen text-slate-900 font-sans antialiased">
+    <div class="relative min-h-screen overflow-hidden">
+      <div
+        class="absolute inset-0 bg-cover bg-center"
+        style="
+          background-image: url('{% static 'images/desk-bg.jpg' %}');
+        "
+      ></div>
+      <div class="absolute inset-0 bg-slate-900/26"></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-white/12 via-transparent to-slate-900/22"
+      ></div>
+      <main class="relative z-10 min-h-screen">
+        {% block content %}{% endblock %}
+      </main>
     </div>
     <script src="{% static 'js/tasks.js' %}"></script>
   </body>
