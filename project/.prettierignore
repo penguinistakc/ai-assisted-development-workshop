@@ -1,0 +1,2 @@
+# Django template tags can be broken by HTML reformatting.
+templates/**/*.html
